@@ -37,6 +37,7 @@ class EditpasswordVC: BaseVC {
     @objc func labelTapped1(_ sender: UITapGestureRecognizer) {
         oldpasslblTopConstraint.constant = 12
         oldpasslblTF.isUserInteractionEnabled = true
+        oldpasslblTF.becomeFirstResponder()
         UIView.animate(withDuration: 0.3) {
             self.view.layoutIfNeeded()
         }
@@ -44,6 +45,7 @@ class EditpasswordVC: BaseVC {
     @objc func labelTapped2(_ sender: UITapGestureRecognizer) {
         passlblTopConstraint.constant = 12
         passlblTF.isUserInteractionEnabled = true
+        passlblTF.becomeFirstResponder()
         UIView.animate(withDuration: 0.3) {
             self.view.layoutIfNeeded()
         }
@@ -51,6 +53,7 @@ class EditpasswordVC: BaseVC {
     @objc func labelTapped3(_ sender: UITapGestureRecognizer) {
         passlblTopConstraint2.constant = 12
         passlblTF2.isUserInteractionEnabled = true
+        passlblTF2.becomeFirstResponder()
         UIView.animate(withDuration: 0.3) {
             self.view.layoutIfNeeded()
         }
